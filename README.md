@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Gijs</h1>
 <h3 align="center">Graduated in Artificial Intelligence and Medicine.</h3>
 
-- 🔭 I am currently working as a doctor at the emergency department. I’ve recently worked as a data engineer, and additionally worked on the [ASReview project](https://github.com/asreview)
+- 🔭 I am currently working as a doctor at the police department. I’ve recently worked as a data engineer for Nationale Nederlanden, and additionally worked on the [ASReview project](https://github.com/asreview)
 
 - 📫 How to reach me: send me a message through my website or instagram (links below)
 
